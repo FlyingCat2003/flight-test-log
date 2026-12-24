@@ -1,0 +1,4 @@
+interface:
+  display_name: "试飞记录整理"
+  short_description: "整理试飞视频、称重与现场反馈，生成飞书试飞记录并跟踪改进和复测"
+  default_prompt: "用 $flight-test-log 整理本次试飞的影像、称重和现场反馈，按架次写出结果与改进计划，先生成中文草稿。"
